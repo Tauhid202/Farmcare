@@ -1,0 +1,243 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+  }
+  
+  body {
+    min-height: 100vh;
+    background-image: none;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /*--------------nav-----------*/
+  nav {
+    background: linear-gradient(45deg, rgb(1, 43, 20), lightgreen);
+    box-shadow: 3px 3px 5px rgba(red, green, blue, alpha);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    left: 0;
+  }
+  
+  nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  
+  nav li {
+    height: 50px;
+    position: relative;
+  }
+  
+  nav a {
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: rgb(255, 255, 255);
+  }
+  
+  nav a:hover {
+    background-color: rgb(0, 51, 30);
+  }
+  
+  nav li:first-child {
+    margin-right: auto;
+  }
+  
+  .dropdown-content {
+    display: none; 
+    position: absolute;
+    background-color: rgb(71, 151, 104);
+    min-width: 160px;
+    z-index: 1; 
+  }
+  
+  nav li:hover .dropdown-content {
+    display: block;
+  }
+  nav img:last-child {
+    width: 30px; 
+    height: 30px; 
+    transition: transform 0.3s; 
+    margin: auto 20px;
+  }
+  nav img:last-child:hover {
+    transform: scale(1.2);
+  }
+  .container{
+    background:linear-gradient(45deg, rgb(1, 43, 20), lightgreen);
+    padding:20px 40px;
+    padding-bottom: 50px;
+    margin: auto ;
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+  
+  .container .heading{
+    text-align: center;
+    padding-bottom: 15px;
+    color:#fff;
+    text-shadow: 0 5px 10px rgba(0,0,0,.2);
+    font-size: 50px;
+    margin-top: 0px;
+  }
+  
+  .container .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap:15px;
+    
+  }
+  
+  .container .box-container .box{
+    box-shadow: 0 5px 10px rgba(0,0,0,.2);
+    border-radius: 5px;
+    background: #fff;
+    text-align: center;
+    padding:20px 10px;
+    position: relative;
+    overflow: hidden;
+  }
+  .container .box-container .box .image-container {
+    position: relative;
+    width: 100%;
+    padding-top: 100%; 
+  }
+  .container .box-container .box img{
+   position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+  }
+  
+  .container .box-container .box h3{
+    color:#444;
+    font-size: 22px;
+    padding:10px 0;
+  }
+  
+  .container .box-container .box p{
+    color:#777;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  
+  .container .box-container .box .btn{
+    margin-top: 5px;
+    display: inline-block;
+    background:#333;
+    color:#fff;
+    font-size: 12px;
+    border-radius: 5px;
+    padding: 8px 15px;
+    text-decoration: none;
+  }
+  
+  .container .box-container .box .btn:hover{
+    letter-spacing: 1px;
+  }
+  
+  .container .box-container .box:hover{
+    box-shadow: 0 10px 15px rgba(0,0,0,.3);
+    transform: scale(1.03);
+  }
+  .btn{
+    display: inline-block;
+    cursor: pointer;
+    padding: 1rem 3rem;
+    font-size: 1.8rem;
+    color: var(--white);
+    text-align: center;
+    text-transform: capitalize;
+    transition: .2s linear;
+    margin-top: 1rem;
+    background-color: green;
+    border-radius: 5rem;
+ }
+ 
+ .btn:hover{
+    border-radius: 5rem;
+ }
+  @media (max-width:768px){
+    .container{
+        padding:20px;
+    }
+  }
+
+.image-container1 {
+    flex: 1;
+    margin-left: 186px;
+    margin-top: 100px;
+}
+
+.text-container1 {
+    flex: 1;
+    padding: 20px;
+    margin-top: 60px;
+    margin-left: 0;
+    background-color: none;
+    color: black;
+    border-right: 5px solid rgb(8, 95, 8);
+}
+#submit-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    background-color:rgb(8, 95, 8);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+#submit-btn:hover {
+    background-color: #043d12;
+}
+.fixed-button {
+  position: fixed;
+  bottom: 40px; 
+  right: 40px; 
+}
+
+.fixed-button img {
+  width: 50px; 
+}
+.fixed-button :hover{
+  transform: scale(1.2);
+}
+
+.fixed-button1 {
+  position: fixed;
+  bottom: 110px; 
+  right: 40px; 
+}
+
+.fixed-button1 img {
+  width: 50px; 
+}
+.fixed-button1 :hover{
+  transform: scale(1.2);
+}
+.bg-gradient-to-r{
+  margin-top: 100px;
+}

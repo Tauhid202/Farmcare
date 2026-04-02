@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+
+body {
+    min-height: 100vh;
+    background-image: none;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav {
+    background: linear-gradient(45deg, rgb(1, 43, 20), lightgreen);
+    box-shadow: 3px 3px 5px rgba(red, green, blue, alpha);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    left: 0;
+}
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav li {
+    height: 50px;
+    position: relative;
+}
+
+nav a {
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: rgb(255, 255, 255);
+}
+
+nav a:hover {
+    background-color: rgb(0, 51, 30);
+}
+
+nav li:first-child {
+    margin-right: auto;
+}
+
+.dropdown-content {
+    display: none; 
+    position: absolute;
+    background-color: rgb(1, 54, 23);
+    min-width: 160px;
+    z-index: 1; 
+}
+nav li:hover .dropdown-content {
+    display: block;
+}
+
+nav img:last-child {
+    width: 30px; 
+    height: 30px; 
+ 
+    transition: transform 0.3s; 
+    margin: auto 20px;
+}
+.att{
+    margin-top: 100px;
+}
+nav img:last-child:hover {
+    transform: scale(1.2);
+}
+.fixed-button {
+    position: fixed;
+    bottom: 40px; 
+    right: 40px; 
+}
+
+.fixed-button img {
+    width: 50px; 
+}
+.fixed-button :hover{
+    transform: scale(1.2);
+}
+
+.fixed-button1 {
+    position: fixed;
+    bottom: 110px; 
+    right: 40px; 
+}
+
+.fixed-button1 img {
+    width: 50px; 
+}
+.fixed-button1 :hover{
+    transform: scale(1.2);
+}
+.header{
+    font-size: 30px;
+}
+.margin{
+    margin-left: 100px;
+}
+.image-container {
+    display: flex;
+    justify-content: left; 
+    margin-top: 20px;
+}
+.image-container img {
+    margin: 0 10px; 
+}
+.margin_{
+    margin-top: 20px;
+    margin-bottom: 30px;
+}

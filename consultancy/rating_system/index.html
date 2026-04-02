@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Experts</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="consultancy.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+   
+</head>
+
+<body>
+    <nav class="flex">
+
+        <ul>
+            <li class="font-bold px-0" style="font-size:40px"><a href="#">FarmCare</a></li>
+            <li class="font-semibold"><a href="../../index.html">Home</a></li>
+            <li class="font-semibold"><a href="#">Services</a>
+                <ul class="dropdown-content">
+                    <li class="font-semibold"><a href="../../home.php">Products</a</li>
+                    <li class="font-semibold"><a href="../diseases.html">Diseases detection </a></li>
+                    <li class="font-semibold"><a href="../consultancy.html">Consultancy</a></li>
+                   
+                </ul>
+            </li>
+           
+            <li class="font-semibold"><a href="../rating_system/booking/message/index.php">Contact us</a></li>
+            
+        </ul>
+        
+    </nav>
+    <div class="container1">
+        <div class="image-container1" style="width: 300px; height: 480px;">
+             <img src="pictures/Screenshot 2024-05-04 192920.png">
+        </div>
+        <div class="text-container1">
+            <h1 class="text-6xl font-semibold leading-normal">Dr. Walter white</h1>
+            <div><b>Date of Birth:</b> 4 June,1991</div>
+            <div><b>Gender :</b> Man</div>
+            <div><b>Nationality :</b> Bangladeshi </div>
+            <div><b>Education :</b></div>
+            <div>
+                <ul>
+                    <li> <b> Bsc,</b> Agriculture Engineering,Sylhet Agriculture University</li>
+                    <li> <b> Msc,</b> Agriculture Engineering,China Agricultural University</li>
+                    <li> <b> PhD,</b> The University of Queensland, Australia</li>
+                </ul>
+            </div>
+            <div><b>Experties in :</b></div>
+            <div>
+                <ul>
+                    <li>Pesticides,Fertilizers</li>
+                </ul>
+            </div>
+            <div><b>Experience :</b></div>
+            <div>
+                <ul>
+                    <li> Lecturer at Du (2015-2018)</li>
+                    <li> GM at Beximco pharmacy(2018-2022)</li>
+                    <li> Chief Eng. at Dhaka Agro Farm (2022-Now)</li>
+                </ul>
+            </div>
+            <div><b> Visit Linkedin profile :</b><a href="https://bd.linkedin.com/"> Linkedin.com/WalterWhite</a></div>
+            <div>
+                <a href="booking/index.php"><button id="submit-btn">Book Now</button></a>
+                <a href="booking/message/index.php"><button id="submit-btn">Message Now</button></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-4 text-center m-auto">
+                <h1><span id="avg_rating">0.0</span>/5.0</h1>
+                <div>
+                    <i class="fa fa-star star-light main_star mr-1"></i>
+                    <i class="fa fa-star star-light main_star mr-1"></i>
+                    <i class="fa fa-star star-light main_star mr-1"></i>
+                    <i class="fa fa-star star-light main_star mr-1"></i>
+                    <i class="fa fa-star star-light main_star mr-1"></i>
+                </div>
+                <span id="total_review">0</span> Reviews
+            </div>
+            <div class="col-sm-4 progressSection">
+                <div class='holder'>
+                    <div>
+                        <div class="progress-label-left">
+                            <b>5</b> <i class="fa fa-star mr-1 text-warning"></i>
+                        </div>
+                        <div class="progress-label-right">
+                            <span id="total_five_star_review"> 0 </span> Reviews
+                        </div>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar bg-warning" id='five_star_progress'>
+
+                        </div>
+                    </div>
+                </div>
+                <div class='holder'>
+                    <div>
+                        <div class="progress-label-left">
+                            <b>4</b> <i class="fa fa-star mr-1 text-warning"></i>
+                        </div>
+                        <div class="progress-label-right">
+                            <span id="total_four_star_review"> 0 </span> Reviews
+                        </div>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-warning" id='four_star_progress'>
+
+                        </div>
+                    </div>
+                </div>
+                <div class='holder'>
+                    <div>
+                        <div class="progress-label-left">
+                            <b>3</b> <i class="fa fa-star mr-1 text-warning"></i>
+                        </div>
+                        <div class="progress-label-right">
+                            <span id="total_three_star_review"> 0 </span> Reviews
+                        </div>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-warning" id='three_star_progress'>
+
+                        </div>
+                    </div>
+                </div>
+                <div class='holder'>
+                    <div>
+                        <div class="progress-label-left">
+                            <b>2</b> <i class="fa fa-star mr-1 text-warning"></i>
+                        </div>
+                        <div class="progress-label-right">
+                            <span id="total_two_star_review"> 0 </span> Reviews
+                        </div>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-warning" id='two_star_progress'>
+
+                        </div>
+                    </div>
+                </div>
+                <div class='holder'>
+                    <div>
+                        <div class="progress-label-left">
+                            <b>1</b> <i class="fa fa-star mr-1 text-warning"></i>
+                        </div>
+                        <div class="progress-label-right">
+                            <span id="total_one_star_review"> 0 </span> Reviews
+                        </div>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-warning" id='one_star_progress'>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4 text-center m-auto ">
+                <style>
+                    .btn-primary {
+                        background-color: #07550d;
+                        color: #fff;
+                        padding: 10px 20px;
+                        border-radius: 5px;
+                    }
+
+                    .btn-primary:hover {
+                        background-color: #1B5E20;
+                    }
+                </style>
+                <button class="btn-primary" id='add_review'> Add Review </button>
+            </div>
+        </div>
+        <div id="display_review">
+
+        </div>
+    </div>
+
+
+    <div class="modal" id="myModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Write your Review</h4>
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                </div>
+                <div class="modal-body text-center">
+                    <h4>
+                        <i class="fa fa-star star-light submit_star mr-1" id='submit_star_1' data-rating='1'
+                            onclick="handleClick(event, this)"></i>
+                        <i class="fa fa-star star-light submit_star  mr-1 " id='submit_star_2' data-rating='2'></i>
+                        <i class="fa fa-star star-light submit_star   mr-1 " id='submit_star_3' data-rating='3'></i>
+                        <i class="fa fa-star star-light submit_star  mr-1 " id='submit_star_4' data-rating='4'></i>
+                        <i class="fa fa-star star-light submit_star  mr-1 " id='submit_star_5' data-rating='5'></i>
+                    </h4>
+                    <div class="form-group">
+                        <input type="text" class="form-control" id='userName' name='userName' placeholder="Enter Name">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="userMessage" id="userMessage" class="form-control"
+                            placeholder="Enter message"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <button class="btn-primary" id='sendReview'>Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

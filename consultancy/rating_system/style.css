@@ -1,0 +1,34 @@
+.progressSection .holder{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
+}
+
+.progressSection .holder > div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.star-light{
+    color:#bbb5!important
+}
+
+
+.text-warning{
+    color:rgb(250, 143, 43)!important
+}
+
+
+.submit_star{
+    cursor: pointer;
+}
+.btn-primary {
+    background-color: #ff6600;
+    color: #fff; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+}
+
+.btn-primary:hover {
+    background-color: #1B5E20; 
+}
